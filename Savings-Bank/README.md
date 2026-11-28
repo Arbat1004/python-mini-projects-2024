@@ -8,14 +8,13 @@ The program creates the `Data` folder and missing `logs.txt`, `expenditure.txt`,
 
 - Python 3.9 or newer
 - `prettytable`
+- `create_pattern`
 
 Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
-
-The project also expects a local `create_pattern.py` module for printing the menu banner.
 
 ## Run
 
